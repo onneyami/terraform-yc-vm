@@ -1,0 +1,4 @@
+folder_id   = "your-folder-id"
+public_key  = "ssh-rsa AAAAB3NzaC1yc2EAAA..."
+vm_name     = "my-dev-vm"
+disk_size_gb = 20
